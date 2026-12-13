@@ -1,8 +1,8 @@
 # Security policy
 
-## Current boundary (v3.0.3)
+## Current boundary (v3.0.5)
 
-This release is a skills-only Claude plugin bundle: Markdown instructions, Markdown templates and an icon. It contains no code, no automation and no stored secrets, and it does not run anything on the user's computer.
+This release is a skills-only release: Markdown instructions, Markdown templates and an icon. It contains no code, no automation and no stored secrets, and it does not run anything on the user's computer.
 
 ## Using the skills safely
 

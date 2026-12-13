@@ -1,19 +1,19 @@
 # Privacy notice — BNM Architecture & Built Environment Academy
 
 **Public publisher label:** BNM  
-**Product:** Architecture & Built Environment Academy (Claude plugin bundle, skills only)  
+**Product:** Architecture & Built Environment Academy (skill library)  
 **Primary operating jurisdiction:** India  
 **Public contact:** +91 98006 01411  
-**Version:** 3.0.3  
+**Version:** 3.0.5  
 **Last updated:** 13 December 2026
 
-## 1. What this plugin is
+## 1. What this skill library is
 
-This plugin is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no software and no analytics of its own.
+This skill library is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no software and no analytics of its own.
 
 ## 2. What BNM collects
 
-**Nothing.** BNM does not receive, store or process the prompts, files or outputs of people who use this plugin.
+**Nothing.** BNM does not receive, store or process the prompts, files or outputs of people who use these skills.
 
 ## 3. Who processes your data
 
@@ -33,6 +33,6 @@ Privacy, support and security enquiries: **+91 98006 01411**. Do not send identi
 
 ## 7. Changes
 
-This notice will be updated if the plugin's behaviour changes. The version and date above identify the current text.
+This notice will be updated if the skill library changes. The version and date above identify the current text.
 
 **This notice is an operational draft, not a legal opinion or compliance certification.**

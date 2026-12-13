@@ -1,8 +1,8 @@
 # Architecture & Built Environment Academy
 
-**Release:** 3.0.3 — BNM / India-configured, skills-only plugin bundle  
+**Release:** 3.0.5 — BNM / India-configured skills-only release  
 **Public publisher label:** BNM  
-**Package type:** Independent Claude plugin bundle: Agent Skills only  
+**Package type:** Independent skill library: Agent Skills only  
 **Skill modules:** 73
 
 A multidisciplinary AI support system for architecture, planning, design, engineering coordination, building technology, BIM/Revit, construction/project management, quantity surveying, asset operations, and higher-education institutions.
@@ -32,7 +32,7 @@ Use `docs/skill-catalogue.md` for the full 73-skill index.
 
 ## Scope
 
-This plugin is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process, store anything or send data anywhere. Listing in the Claude Directory follows Anthropic's review; submission is not approval.
+This release is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process, store anything or send data anywhere. Listing in the Claude Directory follows Anthropic's review; submission is not approval.
 
 ## Framework discipline
 
@@ -57,7 +57,7 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 - Removed the embedded QS 2026 ranking table. The package now links to the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
 - Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (v3.0.3 ships no code.)
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
-- v3.0.3: the plugin now ships Agent Skills and documents only, so the listing describes only what ships.
+- v3.0.5: the release now ships Agent Skills and documents only, so the listing describes only what ships.
 
 See `LICENSE`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `PROFESSIONAL_AND_REGULATORY_LIMITS.md`, `PRIVACY.md`, `SECURITY.md` and `CONTACT_AND_SUPPORT.md`.
 

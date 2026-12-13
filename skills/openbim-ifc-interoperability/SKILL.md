@@ -28,7 +28,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 
 ## Quality-control and professional boundaries
 - Do not equate successful export with full IFC compliance.
-- Confirm IFC release; IFC 4.3.2.0 is a final published release, while later schema development may still be in progress.
+- Confirm IFC release; IFC 4.3 (ADD2 release) is a final published release, while later schema development may still be in progress.
 - Use official validation tools and record software/version; never silently change schema.
 
 ## Interfaces with the Academy

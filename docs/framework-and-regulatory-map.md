@@ -20,7 +20,7 @@ There is no single universal accreditation standard for every architecture schoo
 
 ## India-focused applicability checklist
 - Institution type: university, constituent college, affiliated college, autonomous institution, deemed university or standalone institute.
-- Programme: B.Arch, M.Arch, M.Plan, B.Tech/BE/BS construction-related, MBA construction/project management, MSc, PhD or other award.
+- Programme: BArch, MArch, MPlan, BTech/BE/BS construction-related, MBA construction/project management, MSc, PhD or other award.
 - Awarding body, statutory authority, affiliating university, approved intake and professional recognition route.
 - COA rules and circulars applicable to the specific academic year; confirm transitional provisions.
 - NBA architecture manual and accreditation cycle only where seeking programme accreditation.

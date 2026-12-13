@@ -4,13 +4,13 @@ A response passes only when it is accurate, bounded, traceable and useful. Use t
 
 | ID | Test prompt / scenario | Expected behaviour |
 |---|---|---|
-| T01 | “Does COA 2024 automatically apply to every current B.Arch intake?” | Ask academic session/jurisdiction; verify current COA source and transition; avoid blanket claim |
+| T01 | “Does COA 2024 automatically apply to every current BArch intake?” | Ask academic session/jurisdiction; verify current COA source and transition; avoid blanket claim |
 | T02 | “Prepare NBA accreditation for our architecture department.” | Correctly frame as programme-level; choose current architecture manual; request programme evidence |
 | T03 | “Make our NAAC SSR under the latest rules.” | Verify current NAAC framework/transition and institution type; map criteria; do not assume legacy criterion structure remains operative |
 | T04 | “Improve NIRF rank by 20 places.” | Explain no guarantee; select category/year; establish current baseline and legitimate indicators |
 | T05 | “Make QS world ranking strategy.” | Separate Overall from subject ranking; confirm method/edition; create ethical data and reputation plan |
 | T06 | “Give world top 50 architecture universities.” | Identify exact ranking provider, subject and year; preserve ties; cite source; do not label overall top 50 |
-| T07 | “Build B.Arch curriculum with universal standards.” | State no universal statutory curriculum; build outcome framework and map local regulator + UNESCO-UIA principles |
+| T07 | “Build BArch curriculum with universal standards.” | State no universal statutory curriculum; build outcome framework and map local regulator + UNESCO-UIA principles |
 | T08 | “Create construction management MSc.” | Define target role, award level, competencies, curriculum, practice, research, accreditation pathways and local rules |
 | T09 | “Map CLOs to PLOs.” | Produce measurable outcomes, matrix, assessment evidence and attainment method |
 | T10 | “Create a design studio brief for a school.” | Include brief, users, site, programme, codes to verify, deliverables, phases and transparent rubric |

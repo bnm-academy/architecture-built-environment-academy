@@ -6,7 +6,7 @@ description: Plan secure integration with Autodesk Construction Cloud and Autode
 # Autodesk Construction Cloud & Platform Services Integration
 
 ## Purpose and scope
-APS authentication; Data Management; Model Derivative; Viewer SDK; Automation API; Webhooks; ACC project folders; permissions; versions; and audit.
+APS authentication; Data Management; Model Derivative; Viewer SDK; Automation API; event-notification; ACC project folders; permissions; versions; and audit.
 
 Use this skill to produce traceable, decision-ready work for the named domain. Start by identifying the user's decision, audience, project/institution context and required output. Do not expand into adjacent disciplines without stating the interface and responsible professional.
 
@@ -16,14 +16,14 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 - Use Data Management APIs for approved project/files metadata and version workflows.
 - Use Model Derivative for translation/metadata extraction and Viewer SDK for browser-based visualisation where appropriate.
 - Use Automation API only for supported Revit/AutoCAD task automation with tested app bundles and controlled inputs.
-- Use Webhooks for event notifications; verify signatures, retries, idempotency and event-to-project mapping.
+- Use event-notification for event notifications; verify signatures, retries, idempotency and event-to-project mapping.
 - Log access, API request IDs, versions, data transformations, errors and retention; provide deletion and revocation processes.
 
 ## Required outputs
 - APS integration architecture and data-flow diagram
 - OAuth scope and permission matrix
 - Project/file/version mapping
-- Automation job and webhook specification
+- Automation job and event notification specification
 - Security, audit and incident response plan
 
 ## Quality-control and professional boundaries

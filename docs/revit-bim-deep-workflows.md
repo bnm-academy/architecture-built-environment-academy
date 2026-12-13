@@ -85,7 +85,7 @@ BIM is the structured management of information throughout an asset lifecycle. R
 - Validate spatial hierarchy, IFC entities, object types, properties, classifications, units, coordinates, materials, quantities and GUID stability.
 - Use IDS for machine-readable information requirements where supported; use BCF for model-based issue exchange.
 - Test representative files in target software and document mapping loss, unsupported geometry and exporter settings.
-- IFC 4.3.2.0 is a published final release; later development must be labelled accurately. Check the current buildingSMART release register before fixing contract requirements.
+- IFC 4.3 (ADD2 release) is a published final release; later development must be labelled accurately. Check the current buildingSMART release register before fixing contract requirements.
 
 ## 9. 4D, 5D, 6D and digital twin
 
@@ -97,7 +97,7 @@ BIM is the structured management of information throughout an asset lifecycle. R
 
 ## 10. Autodesk Construction Cloud / APS architecture
 
-A future cloud integration can use authorised Autodesk Platform Services and Construction Cloud APIs for data management, model derivative/metadata, viewer, automation and webhook event workflows. It must use registered applications, authorised OAuth, least-privilege scopes, token security, consent, audit, revocation and current API terms. API pricing, rate limits, supported file formats and availability must be checked at deployment.
+A future cloud integration can use authorised Autodesk Platform Services and Construction Cloud APIs for data management, model derivative/metadata, viewer, automation and event notification event workflows. It must use registered applications, authorised OAuth, least-privilege scopes, token security, consent, audit, revocation and current API terms. API pricing, rate limits, supported file formats and availability must be checked at deployment.
 
 ## 11. Release-specific caution
 

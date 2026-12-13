@@ -8,7 +8,7 @@ This is a navigation register, not a reproduction of standards or a claim of uni
 | Asset information | ISO 19650-3 and owner AIR requirements | Operational-phase information management; align to the owner's asset systems and appointment. |
 | BIM security | ISO 19650-5 | Security-minded information management; apply proportional security controls. |
 | Health and safety information | ISO 19650-6 | Health and safety information management; verify publication status and local implementation. |
-| IFC | ISO 16739-1 / buildingSMART IFC | Vendor-neutral information exchange. buildingSMART identifies IFC 4.3.2.0 as a final published version; check the official release register and required exchange profile. |
+| IFC | ISO 16739-1 / buildingSMART IFC | Vendor-neutral information exchange. buildingSMART identifies IFC 4.3 (ADD2 release) as a final published version; check the official release register and required exchange profile. |
 | Information delivery specification | buildingSMART IDS | Machine-readable requirements for IFC properties and data completeness where supported. |
 | BIM collaboration format | buildingSMART BCF | Issue communication linked to model objects/viewpoints. |
 | Classification | ISO 12006 family; Uniclass, OmniClass, MasterFormat, UniFormat and national systems | Classification depends on owner, contract, country, procurement and asset lifecycle. Do not mix codes without mapping. |
@@ -39,7 +39,7 @@ This is a navigation register, not a reproduction of standards or a claim of uni
 ## Critical 2026 change watch
 
 1. **ISO/DIS 19650-1 edition 2:** ISO showed this as a Draft International Standard under enquiry in 2026, expected to replace ISO 19650-1:2018 when finalised. Do not cite the draft as a published requirement unless the contract explicitly references a draft.
-2. **IFC:** buildingSMART lists IFC 4.3.2.0 as a final version and describes IFC 5 as future/in development. State exact schema version in every exchange requirement.
-3. **Autodesk APIs:** APS includes Data Management, Model Derivative, Automation, Viewer and Webhooks APIs; confirm current API docs, pricing, quota and auth scopes for the registered app.
+2. **IFC:** buildingSMART lists IFC 4.3 (ADD2 release) as a final version and describes IFC 5 as future/in development. State exact schema version in every exchange requirement.
+3. **Autodesk APIs:** APS includes Data Management, Model Derivative, Automation, Viewer and event-notification APIs; confirm current API docs, pricing, quota and auth scopes for the registered app.
 4. **Revit API:** release-specific. Autodesk's Revit 2026 API guide describes `.addin` registration and in-process API applications; use the matching release assemblies and valid API execution context.
 5. **QS 2026:** the subject ranking is the Architecture & Built Environment ranking, not the overall QS world ranking. Do not mix rank tables or editions.
