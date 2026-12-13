@@ -1,69 +1,31 @@
 # Architecture & Built Environment Academy
 
-**Release:** 3.0.8, BNM / India-configured skills-only release  
-**Public publisher label:** BNM  
-**Package type:** Independent skill library: Agent Skills only  
-**Skill modules:** 73
+Published by BNM. Independent, and not affiliated with or endorsed by Anthropic, Autodesk, QS or any regulator.
 
-A multidisciplinary AI support system for architecture, planning, design, engineering coordination, building technology, BIM/Revit, construction/project management, quantity surveying, asset operations, and higher-education institutions.
-
-> This is a broad professional workflow assistant, not a replacement for authorised architects, engineers, quantity surveyors, fire engineers, code officials, accreditors, university quality offices, or licensed software. The package does not claim to inspect or modify live RVT/ACC files unless a separate integration is actually deployed and authorised.
+A set of 73 Agent Skills for architecture, planning and design, engineering coordination, building technology, BIM and Revit, construction and project management, quantity surveying, facilities management and higher-education quality work.
 
 ## What is included
 
-### A. 73 specialist Agent Skills
-
-The `skills/` directory contains detailed task instructions for:
-
-- Institutional leadership, governance, finance, HR, academic calendars, university operations and data intelligence.
-- COA, NBA, NAAC, NIRF, QS and relevant international accreditation/validation/benchmarking workflows.
-- Architecture programme development, curriculum, OBE, studio teaching, assessment, thesis/jury, research/PhD and student lifecycle.
-- Architectural design, typologies, space programming, interiors, landscape, urban design, regional planning, housing and public realm.
-- Façade, building physics, daylight, lighting, acoustics, accessibility, fire safety, environmental impact, heritage, pathology and retrofit.
-- Structural, geotechnical, civil, mobility, utilities, water/wastewater, building services and infrastructure interfaces.
-- Revit Architecture, Revit Structure, Revit MEP, Revit families, model governance, Dynamo, Revit API, APS/ACC, IFC/openBIM, clash management, 4D/5D, scan-to-BIM and digital twins.
-- Construction methods, temporary works, project controls, contracts, procurement, cost, HSE, commissioning, asset and facilities management.
-
-The skill catalogue in the `docs` folder indexes all 73 skills.
-
-### B. Global reference library and templates
-
-`docs/` includes the master operating manual, skill catalogue, accreditation/regulatory map, global standards register, BIM/Revit handbook, ranking benchmark protocol, QS Architecture & Built Environment official-source and lawful-use guide and source register. `templates/` contains programme, evidence, risk, BIM issue, BOQ, design review, academic calendar, project execution and strategy templates.
-
-## Scope
-
-This release is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process or store anything. Submission is not approval.
+- 73 skills, one per folder in the skills folder.
+- Reference documents, including a skill catalogue, a framework map and a standards register.
+- Fill-in templates for registers, checklists and plans.
 
 ## Framework discipline
 
-COA, NBA, NAAC, NIRF, QS, RIBA, ARB, NAAB, ABET, UNESCO-UIA and CIOB are not interchangeable. They have different jurisdiction, scope and purpose. For every framework task identify country, regulator, institution type, programme, session/year, framework/version, effective date, official source and evidence owner. Ranking is not accreditation; institutional assessment is not programme accreditation; professional registration is not the same as programme validation.
+COA, NBA, NAAC, NIRF, QS, RIBA, ARB, NAAB, ABET, UNESCO-UIA and CIOB are not interchangeable. Ranking is not accreditation, and professional registration is not programme validation. Always confirm the country, regulator, edition and official source.
 
-## BIM/Revit discipline
+## Limits
 
-- Treat Revit release/build and API compatibility as version-specific.
-- Use the Revit API only inside valid Revit API contexts and supported threads.
-- Use Autodesk Platform Services / Autodesk Construction Cloud only with authorised accounts, app registrations, current scopes, consent and current usage terms.
-- Treat IFC as an exchange standard with a declared schema, exchange requirement and validation process, not a promise of lossless round-tripping.
-- Model-derived quantities require reconciliation with the project's measurement rules and the contract before commercial use.
+These skills support qualified people. They do not certify designs, codes, fire or life safety, structural adequacy, accessibility, quantities, costs, accreditation or rankings. Verify every code edition and statutory requirement from official sources, and obtain professional and institutional sign-off.
 
-## Safety, privacy and limits
+## Privacy
 
-This bundle collects no data and has no analytics or tracking. Do not paste personal data, student or staff records, confidential client drawings or credentials into Claude when using these skills unless your own institution's policies allow it.
+This release collects no data and contains no code. Do not paste personal data, student or staff records, or confidential client material into Claude unless your institution allows it.
 
-The Academy does not certify architecture or engineering designs, fire/life safety, structural adequacy, accessibility, cost plans, BOQs, legal compliance, approvals, accreditation outcomes or rankings. All code editions, statutory requirements, manufacturer data, local rates and software behaviours must be verified from current primary sources. Human professional and institutional sign-off is required.
+## Licence
 
-## Legal-clean release changes
+Original written material is offered under Creative Commons Attribution 4.0 International, to the extent BNM holds the rights. Third-party names and material are excluded.
 
-- Removed the embedded QS 2026 ranking table. The package now names the official QS source and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
-- Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (This release ships no code.)
-- Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
-- v3.0.8: the release ships Agent Skills and documents only, so the listing describes only what ships.
+## Contact
 
-See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact details in this release.
-
-Primary intended jurisdiction: India. Public contact: +91 98006 01411. No global legal clearance is represented. Live contact verification, trademark clearance and India/international legal review remain publisher responsibilities. No endorsement or affiliation is implied.
-
-
-## BNM / India configuration
-
-See the contact details, privacy notice and India jurisdiction note in this release. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
+BNM, India. Phone +91 98006 01411.

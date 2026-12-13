@@ -1,12 +1,13 @@
 # Changelog
 
-## 3.0.8 — Skills-only directory release (13 December 2026)
+## 3.0.9 — Skills-only directory release (13 December 2026)
 
 - Published as a skills-only plugin: earlier companion software and its tests are no longer part of this bundle, so the listing describes only what ships.
 - Removed internal release documents (publication gates, release audit, hosted-service terms template, listing draft) and every file that is not Markdown, JSON or an image, to meet the Claude Directory's rules for publishers that are not Verified organisations. Templates are now Markdown tables.
 - Rewrote the privacy and security notices for a plugin that collects no data and runs no code.
 - Removed web addresses, domain-like abbreviations (BArch, BTech) and address-like version numbers from the text; sources are named instead.
 - Added a plugin icon.
+- Shortened the overview to a plain summary.
 - Dropped the "Autodesk" and "QS" keywords from the manifest to reduce third-party trademark use.
 
 ## 3.0.2 — BNM / India legal-clean configuration (13 December 2026)
