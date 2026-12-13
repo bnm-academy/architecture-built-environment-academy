@@ -24,11 +24,11 @@ The `skills/` directory contains detailed task instructions for:
 - Revit Architecture, Revit Structure, Revit MEP, Revit families, model governance, Dynamo, Revit API, APS/ACC, IFC/openBIM, clash management, 4D/5D, scan-to-BIM and digital twins.
 - Construction methods, temporary works, project controls, contracts, procurement, cost, HSE, commissioning, asset and facilities management.
 
-Use `docs/skill-catalogue.md` for the full 73-skill index.
+The skill catalogue in the `docs` folder indexes all 73 skills.
 
 ### B. Global reference library and templates
 
-`docs/` includes the master operating manual, skill catalogue, accreditation/regulatory map, global standards register, BIM/Revit handbook, ranking benchmark protocol, QS Architecture & Built Environment official-source link and lawful-use guide and source register. `templates/` contains programme, evidence, risk, BIM issue, BOQ, design review, academic calendar, project execution and strategy templates.
+`docs/` includes the master operating manual, skill catalogue, accreditation/regulatory map, global standards register, BIM/Revit handbook, ranking benchmark protocol, QS Architecture & Built Environment official-source and lawful-use guide and source register. `templates/` contains programme, evidence, risk, BIM issue, BOQ, design review, academic calendar, project execution and strategy templates.
 
 ## Scope
 
@@ -54,16 +54,16 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 
 ## Legal-clean release changes
 
-- Removed the embedded QS 2026 ranking table. The package now links to the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
+- Removed the embedded QS 2026 ranking table. The package now names the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
 - Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (v3.0.3 ships no code.)
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
 - v3.0.5: the release now ships Agent Skills and documents only, so the listing describes only what ships.
 
-See `LICENSE`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `PROFESSIONAL_AND_REGULATORY_LIMITS.md`, `PRIVACY.md`, `SECURITY.md` and `CONTACT_AND_SUPPORT.md`.
+See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact page in this repository.
 
 Primary intended jurisdiction: India. Public contact: +91 98006 01411. No global legal clearance is represented. Live contact verification, trademark clearance and India/international legal review remain publisher responsibilities. No endorsement or affiliation is implied.
 
 
 ## BNM / India configuration
 
-See `CONTACT_AND_SUPPORT.md`, `PRIVACY.md` and `INDIA_JURISDICTION_AND_DATA_PROTECTION.md`. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
+See the contact page, privacy notice and India jurisdiction note in this repository. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.

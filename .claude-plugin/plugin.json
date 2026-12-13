@@ -1,7 +1,7 @@
 {
   "name": "architecture-built-environment-academy",
   "displayName": "Architecture & Built Environment Academy",
-  "version": "3.0.5",
+  "version": "3.0.6",
   "description": "Independent multidisciplinary architecture, built-environment, BIM/Revit, construction-management and higher-education workflows for Claude, delivered as 73 Agent Skills. Published by BNM; not affiliated with or endorsed by Anthropic, Autodesk or any regulator.",
   "author": {
     "name": "BNM"
@@ -9,9 +9,6 @@
   "license": "CC BY 4.0 for original written materials; third-party material excluded. See LICENSE.",
   "homepage": "https://github.com/bnm-academy/architecture-built-environment-academy",
   "repository": "https://github.com/bnm-academy/architecture-built-environment-academy",
-  "documentationUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/docs/skill-catalogue.md",
-  "supportUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/CONTACT_AND_SUPPORT.md",
-  "privacyPolicyUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/PRIVACY.md",
   "keywords": [
     "architecture",
     "architectural-design",
