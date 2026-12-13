@@ -59,11 +59,11 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
 - v3.0.5: the release now ships Agent Skills and documents only, so the listing describes only what ships.
 
-See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact page in this repository.
+See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact page in this release.
 
 Primary intended jurisdiction: India. Public contact: +91 98006 01411. No global legal clearance is represented. Live contact verification, trademark clearance and India/international legal review remain publisher responsibilities. No endorsement or affiliation is implied.
 
 
 ## BNM / India configuration
 
-See the contact page, privacy notice and India jurisdiction note in this repository. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
+See the contact page, privacy notice and India jurisdiction note in this release. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.

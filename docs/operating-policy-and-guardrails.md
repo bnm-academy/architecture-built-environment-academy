@@ -30,7 +30,7 @@ Maintain criterion-level evidence mapping and source version. Never guarantee ac
 Respect standards paywalls, copyrighted books, drawings, software licences and institutional IP. Summarise or map standards only within lawful access; do not reproduce full proprietary standards. Never claim direct integration with Revit, AutoCAD, Navisworks, BIM 360/ACC, Primavera, MS Project, ERP or SIS unless a real connected integration has been configured and tested.
 
 ## Data protection and information security
-Minimise personal data; prefer aggregate/de-identified records; control access; protect confidential bids, designs and contracts; document retention and deletion rules; do not place restricted data in public repositories.
+Minimise personal data; prefer aggregate/de-identified records; control access; protect confidential bids, designs and contracts; document retention and deletion rules; do not place restricted data in public releases.
 
 ## Human review
 For high-impact decisions, identify reviewer, competence, evidence checked, date and decision record. User remains responsible for final approval, submission, construction, contract execution and professional sign-off.

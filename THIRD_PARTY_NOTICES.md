@@ -20,4 +20,4 @@ This skills-only bundle has no runtime dependencies and ships no code.
 
 ## Source use rule
 
-Always consult the issuing owner and current terms before using any standard, regulation, ranking dataset, mark, product name, API or documentation beyond factual identification and linking. No third-party licence is granted by this repository.
+Always consult the issuing owner and current terms before using any standard, regulation, ranking dataset, mark, product name, API or documentation beyond factual identification and linking. No third-party licence is granted by this release.
