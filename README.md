@@ -1,6 +1,6 @@
 # Architecture & Built Environment Academy
 
-**Release:** 3.0.5 — BNM / India-configured skills-only release  
+**Release:** 3.0.8, BNM / India-configured skills-only release  
 **Public publisher label:** BNM  
 **Package type:** Independent skill library: Agent Skills only  
 **Skill modules:** 73
@@ -32,7 +32,7 @@ The skill catalogue in the `docs` folder indexes all 73 skills.
 
 ## Scope
 
-This release is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process, store anything or send data anywhere. Listing in the Claude Directory follows Anthropic's review; submission is not approval.
+This release is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process or store anything. Submission is not approval.
 
 ## Framework discipline
 
@@ -42,7 +42,7 @@ COA, NBA, NAAC, NIRF, QS, RIBA, ARB, NAAB, ABET, UNESCO-UIA and CIOB are not int
 
 - Treat Revit release/build and API compatibility as version-specific.
 - Use the Revit API only inside valid Revit API contexts and supported threads.
-- Use Autodesk Platform Services / Autodesk Construction Cloud only with authorised accounts, app registrations, current API scopes, consent and current usage terms.
+- Use Autodesk Platform Services / Autodesk Construction Cloud only with authorised accounts, app registrations, current scopes, consent and current usage terms.
 - Treat IFC as an exchange standard with a declared schema, exchange requirement and validation process, not a promise of lossless round-tripping.
 - Model-derived quantities require reconciliation with the project's measurement rules and the contract before commercial use.
 
@@ -54,16 +54,16 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 
 ## Legal-clean release changes
 
-- Removed the embedded QS 2026 ranking table. The package now names the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
-- Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (v3.0.3 ships no code.)
+- Removed the embedded QS 2026 ranking table. The package now names the official QS source and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
+- Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (This release ships no code.)
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
-- v3.0.5: the release now ships Agent Skills and documents only, so the listing describes only what ships.
+- v3.0.8: the release ships Agent Skills and documents only, so the listing describes only what ships.
 
-See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact page in this release.
+See the licence, third-party notices, trademark notice, professional limits, privacy notice, security policy and contact details in this release.
 
 Primary intended jurisdiction: India. Public contact: +91 98006 01411. No global legal clearance is represented. Live contact verification, trademark clearance and India/international legal review remain publisher responsibilities. No endorsement or affiliation is implied.
 
 
 ## BNM / India configuration
 
-See the contact page, privacy notice and India jurisdiction note in this release. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
+See the contact details, privacy notice and India jurisdiction note in this release. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
