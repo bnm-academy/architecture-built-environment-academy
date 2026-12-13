@@ -2,7 +2,7 @@
 
 Copy this table into a spreadsheet or document and fill one row per item. Columns are listed in the header row.
 
-| check_id | review_area | check | expected_evidence | owner | status | issue_reference |
+| Check ID | Review area | Check | Expected evidence | Owner | Status | Issue reference |
 |---|---|---|---|---|---|---|
 | RVT-001 | Project setup | Correct Revit release and build recorded | Project setup record |  | Open |  |
 | RVT-002 | Coordinates | Shared coordinates and source survey verified | Coordinate control report |  | Open |  |

@@ -1,6 +1,6 @@
 ---
 name: specification-materials-workmanship
-description: Prepare coordinated, measurable specifications and workmanship criteria for design intent, procurement, installation and quality control.
+description: Prepare coordinated, measurable specifications and workmanship criteria for design intent, procurement, fixing and quality control.
 ---
 
 # Technical Specifications, Materials & Workmanship
@@ -12,7 +12,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 
 ## Operating workflow
 - Define scope, responsibility, performance outcomes, interfaces, exclusions and applicable standards.
-- Write product and installation clauses with measurable criteria, testing, tolerances and acceptance conditions.
+- Write product, fixing and workmanship clauses with measurable criteria, testing, tolerances and acceptance conditions.
 - Coordinate specification sections with drawings, schedules, BIM properties, BOQ and procurement packages.
 - Review product declarations, test certificates, environmental product data, fire/acoustic/thermal performance and compatibility.
 - Establish sample, benchmark, mock-up, inspection, hold-point and non-conformance processes.

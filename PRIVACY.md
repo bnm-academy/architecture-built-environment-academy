@@ -9,7 +9,7 @@
 
 ## 1. What this plugin is
 
-This plugin is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no MCP server, no executable add-in, no analytics and no network calls of its own.
+This plugin is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no server, no software component and no analytics of its own.
 
 ## 2. What BNM collects
 
@@ -17,15 +17,15 @@ This plugin is a set of 73 Agent Skills: written instructions that Claude reads 
 
 ## 3. Who processes your data
 
-When you use these skills, your conversation is processed by Claude and Anthropic under Anthropic's own terms and privacy policy. Anything you connect to Claude separately (other connectors, uploaded files) is governed by those services' terms, not by BNM.
+When you use these skills, your conversation is processed by Claude and Anthropic under Anthropic's own terms and privacy policy. Anything you connect to Claude separately, or files you share with it, is governed by those services' terms, not by BNM.
 
 ## 4. Your responsibilities
 
-Do not paste personal data, student or staff records, children's data, health information, passwords, API keys, confidential client drawings or proprietary project models into Claude unless your institution's or employer's policies allow it. Prefer anonymised, redacted, aggregate or synthetic data.
+Do not paste personal data, student or staff records, children's data, health information, passwords, access keys, confidential client drawings or proprietary project models into Claude unless your institution's or employer's policies allow it. Prefer anonymised, redacted, aggregate or synthetic data.
 
 ## 5. Future hosted services
 
-A hosted MCP connector was planned in earlier release candidates. It is not part of this release. If BNM launches a hosted service later, a separate privacy notice covering hosting, retention, transfers and user rights under Indian law (including the phased commencement of the Digital Personal Data Protection Act, 2023 and Rules, 2025) will be published before launch.
+A separately listed hosted connector may be offered by BNM. It is not part of this plugin. Any hosted service will have its own privacy notice covering hosting, retention, transfers and user rights under Indian law, including the phased commencement of the Digital Personal Data Protection Act, 2023 and Rules, 2025.
 
 ## 6. Contact
 

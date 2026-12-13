@@ -15,7 +15,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 - Create federated model and apply clash rules by discipline, system, clearance, maintenance, construction sequence and safety.
 - Filter duplicate/false-positive clashes; distinguish hard clash, soft clash, clearance, access, sequencing and design issue.
 - Assign issue priority, accountable owner, due date, affected elements, viewpoint, required response and closure evidence.
-- Link model objects to WBS/activity IDs for 4D simulations and validate temporary works, access and installation sequence.
+- Link model objects to WBS/activity IDs for 4D simulations and validate temporary works, access and erection sequence.
 - Map model quantities to cost codes/BOQ measurement rules for 5D; track exclusions, waste, phase and confidence.
 - Report trends: open/overdue/recurring issues, ageing, closure rate, high-risk issues and change impact.
 

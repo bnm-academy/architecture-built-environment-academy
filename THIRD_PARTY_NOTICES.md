@@ -4,12 +4,14 @@ This package intentionally contains no copied ranking tables, full standards, pr
 
 ## Main external references
 
-- **Anthropic / Claude:** <https://www.anthropic.com/> and <https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy>. Claude is a third-party platform; this Academy is not made, sponsored, validated or endorsed by Anthropic.
-- **QS / TopUniversities:** <https://www.topuniversities.com/>; data copyright notice: <https://www.topuniversities.com/data-copyright>; terms: <https://www.topuniversities.com/terms-conditions>. No QS ranking dataset is included. Seek separate written permission or licence for any reproduction, adaptation, redistribution or commercial reuse.
-- **Autodesk / Revit / Dynamo / APS / ACC:** <https://www.autodesk.com/>; Revit API documentation: <https://help.autodesk.com/>; APS Terms: <https://www.autodesk.com/company/legal-notices-trademarks/terms-of-service-autodesk360-web-services/forge-platform-web-services-api-terms-of-service>. No Autodesk binaries, Revit assemblies, proprietary SDK files or add-in source are included.
-- **ISO:** <https://www.iso.org/>. Standards are identified by designation or linked to official pages; no full ISO standard text is included. ISO standards are generally copyrighted and may require purchase/licensing.
-- **buildingSMART:** <https://www.buildingsmart.org/>. IFC/openBIM references are pointers to published source materials; no proprietary certification is claimed.
-- **Council of Architecture (India), NBA, NAAC, NIRF, UGC, BIS:** Official names and source links are used for identification and regulatory mapping. No approval, partnership or endorsement is claimed.
+Sources are named rather than linked. Find each on the issuing organisation's official website.
+
+- **Anthropic / Claude:** Anthropic's website and Software Directory Policy. Claude is a third-party platform; this Academy is not made, sponsored, validated or endorsed by Anthropic.
+- **QS / TopUniversities:** the QS TopUniversities website, its data copyright notice and its terms and conditions. No QS ranking dataset is included. Seek separate written permission or licence for any reproduction, adaptation, redistribution or commercial reuse.
+- **Autodesk / Revit / Dynamo / APS / ACC:** Autodesk's website, the Revit API documentation and the Autodesk Platform Services terms. No Autodesk binaries, Revit assemblies, proprietary SDK files or add-in source are included.
+- **ISO:** the ISO website. Standards are identified by designation; no full ISO standard text is included. ISO standards are generally copyrighted and may require purchase/licensing.
+- **buildingSMART:** the buildingSMART International website. IFC/openBIM references are pointers to published source materials; no proprietary certification is claimed.
+- **Council of Architecture (India), NBA, NAAC, NIRF, UGC, BIS:** Official names are used for identification and regulatory mapping. No approval, partnership or endorsement is claimed.
 - **RIBA, ARB, NAAB, ABET, UNESCO-UIA, CIOB, RICS, FIDIC, AIA, NEC, USGBC, BRE/BREEAM, IWBI, EDGE:** Names are used descriptively to identify professional, standards, contract, validation or rating frameworks. Their marks, handbooks, standards, contracts and proprietary manuals are not reproduced.
 
 ## Dependencies

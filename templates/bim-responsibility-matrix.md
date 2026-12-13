@@ -2,7 +2,7 @@
 
 Copy this table into a spreadsheet or document and fill one row per item. Columns are listed in the header row.
 
-| information_container | discipline | task_team | author | reviewer | approver | exchange_stage | LOIN | format | CDE_status |
+| Information container | Discipline | Task team | Author | Reviewer | Approver | Exchange stage | LOIN | Format | CDE status |
 |---|---|---|---|---|---|---|---|---|---|
 | A-Model | Architecture | Architectural team |  |  |  | Stage 3 | To define | RVT/IFC | Shared |
 | S-Model | Structure | Structural team |  |  |  | Stage 3 | To define | RVT/IFC | Shared |

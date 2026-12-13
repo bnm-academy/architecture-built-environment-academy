@@ -2,11 +2,11 @@
 
 This Academy package does **not** reproduce, cache, redistribute, transform or republish QS ranking tables, scores, rank positions, logos, graphics or other QS datasets.
 
-For current Architecture & Built Environment subject rankings, consult the official source directly:
+For current Architecture & Built Environment subject rankings, consult these official QS pages directly (search for them by name on the QS TopUniversities website):
 
-- [QS World University Rankings by Subject — Architecture & Built Environment](https://www.topuniversities.com/university-subject-rankings/architecture-built-environment)
-- [QS Data Copyright notice](https://www.topuniversities.com/data-copyright)
-- [QS Terms & Conditions](https://www.topuniversities.com/terms-conditions)
+- QS World University Rankings by Subject — Architecture & Built Environment
+- QS Data Copyright notice
+- QS Terms & Conditions
 
 QS states that its rankings data is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International, and its terms separately restrict reproduction and commercial use without the required permission. Check the live notices and obtain written permission or a separate licence before copying, embedding, adapting, redistributing or using QS ranking data in any commercial product, paid report, public dataset or marketing material.
 

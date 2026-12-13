@@ -2,6 +2,6 @@
 
 Copy this table into a spreadsheet or document and fill one row per item. Columns are listed in the header row.
 
-| risk_id | project_or_institution | category | cause | event | consequence | likelihood | impact | initial_rating | existing_controls | mitigation_action | owner | due_date | residual_likelihood | residual_impact | residual_rating | trigger | contingency | status | review_date |
+| Risk ID | Project or institution | Category | Cause | Event | Consequence | Likelihood | Impact | Initial rating | Existing controls | Mitigation action | Owner | Due date | Residual likelihood | Residual impact | Residual rating | Trigger | Contingency | Status | Review date |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

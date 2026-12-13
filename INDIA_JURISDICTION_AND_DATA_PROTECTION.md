@@ -40,12 +40,14 @@ The Academy must not hold itself out as a registered architectural practice, sta
 
 ## 6. Official references
 
-- DPDP Act, 2023: https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf
-- Commencement notification G.S.R. 843(E): https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf
-- DPDP Rules, 2025 and phased commencement: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
-- MeitY official DPDP Rules page: https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa
-- IT Act, 2000: https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf
-- SPDI Rules, 2011: https://meity.gov.in/sites/upload_files/dit/files/GSR313E_10511%281%29.pdf
-- Architects Act, 1972: https://www.indiacode.nic.in/handle/123456789/1548
+Find each on the India Code or MeitY official websites.
+
+- DPDP Act, 2023
+- Commencement notification G.S.R. 843(E)
+- DPDP Rules, 2025 and phased commencement
+- MeitY official DPDP Rules page
+- IT Act, 2000
+- SPDI Rules, 2011
+- Architects Act, 1972
 
 **Do not rely on this note as a complete legal register.**

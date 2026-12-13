@@ -17,7 +17,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 - Coordinate fire compartments, protected shafts, cavity barriers, dampers, penetration seals, structural fire protection and façade spread.
 - Coordinate alarm, detection, smoke control, sprinkler, hydrant, hose reel, emergency power and fire command interfaces.
 - Prepare drawings, calculations, schedules, product evidence, inspection hold points and commissioning requirements.
-- Verify design changes, site installations, integrated systems tests and as-built fire-safety information.
+- Verify design changes, fire-safety work as built on site, integrated systems tests and as-built fire-safety information.
 
 ## Required outputs
 - Fire strategy report and code matrix

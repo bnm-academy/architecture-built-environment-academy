@@ -28,12 +28,12 @@
 
 ## Legal reference points checked
 
-- Anthropic Software Directory Policy (27 October 2026): <https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy>. It requires IP compliance, data minimisation, privacy disclosures, verified contact/support, documentation, at least three working examples, applicable MCP tool annotations and secure transport expectations.
-- Anthropic plugin directory announcement: <https://claude.com/resources/articles/build-plugins-for-claude>. A plugin/connector submission is reviewed by Anthropic; submission is not approval.
-- QS Data Copyright: <https://www.topuniversities.com/data-copyright> and Terms: <https://www.topuniversities.com/terms-conditions>.
-- Autodesk Terms and APS Developer Terms: <https://www.autodesk.com/company/terms-of-use/en/offering-types-and-benefits> and <https://www.autodesk.com/company/legal-notices-trademarks/terms-of-service-autodesk360-web-services/forge-platform-web-services-api-terms-of-service>.
-- MCP authorization specification: <https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization>.
-- India Copyright Act, 1957, Section 2(d)(vi) (computer-generated works): <https://copyright.gov.in/Copyright_Act_1957/chapter_i.html>. This India-specific rule does not resolve worldwide ownership or third-party rights.
+- Anthropic Software Directory Policy (27 October 2026). It requires IP compliance, data minimisation, privacy disclosures, verified contact/support, documentation, at least three working examples, applicable MCP tool annotations and secure transport expectations.
+- Anthropic plugin directory announcement. A plugin/connector submission is reviewed by Anthropic; submission is not approval.
+- QS data copyright notice and terms and conditions.
+- Autodesk Terms and APS Developer Terms.
+- MCP authorization specification.
+- India Copyright Act, 1957, Section 2(d)(vi) (computer-generated works). This India-specific rule does not resolve worldwide ownership or third-party rights.
 
 ## Release conclusion
 

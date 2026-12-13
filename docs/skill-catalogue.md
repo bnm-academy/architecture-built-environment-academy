@@ -248,7 +248,7 @@ Manage construction site safety, quality assurance, inspections, environmental c
 
 ## Technical Specifications, Materials & Workmanship
 **Skill path:** `skills/specification-materials-workmanship/SKILL.md`
-Prepare coordinated, measurable specifications and workmanship criteria for design intent, procurement, installation and quality control.
+Prepare coordinated, measurable specifications and workmanship criteria for design intent, procurement, fixing and quality control.
 
 ## Structural Engineering Coordination
 **Skill path:** `skills/structural-engineering-coordination/SKILL.md`

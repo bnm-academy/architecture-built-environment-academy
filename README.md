@@ -30,13 +30,13 @@ Use `docs/skill-catalogue.md` for the full 73-skill index.
 
 `docs/` includes the master operating manual, skill catalogue, accreditation/regulatory map, global standards register, BIM/Revit handbook, ranking benchmark protocol, QS Architecture & Built Environment official-source link and lawful-use guide and source register. `templates/` contains programme, evidence, risk, BIM issue, BOQ, design review, academic calendar, project execution and strategy templates.
 
-## Claude installation and public distribution
+## Using the plugin and public distribution
 
-This repository is a Claude plugin bundle containing Agent Skills only. It does not start any MCP server, run any local process, or send data to any BNM-operated service. Skills are instructions that Claude reads; all processing happens inside the user's Claude session under Anthropic's own terms.
+This repository is a Claude plugin bundle containing Agent Skills only. It does not run any process or send data to any BNM-operated service. Skills are instructions that Claude reads; all processing happens inside the user's Claude session under Anthropic's own terms.
 
 An MCP connector and a Revit add-in were developed in earlier release candidates. They are **not** part of this bundle and will only be published separately once they are deployed, security-tested and cleared.
 
-Install: add this repository as a plugin source in Claude, or install it from the Claude Directory if and when the listing is approved. Submission is not approval.
+Add it to Claude from the Claude Directory once the listing is approved. Submission is not approval.
 
 ## Framework discipline
 
@@ -52,7 +52,7 @@ COA, NBA, NAAC, NIRF, QS, RIBA, ARB, NAAB, ABET, UNESCO-UIA and CIOB are not int
 
 ## Safety, privacy and limits
 
-This bundle collects no data. It contains no server, analytics, tracking or network calls of its own. Do not paste personal data, student or staff records, confidential client drawings or credentials into Claude when using these skills unless your own institution's policies allow it.
+This bundle collects no data. It contains no server, analytics or tracking of its own. Do not paste personal data, student or staff records, confidential client drawings or credentials into Claude when using these skills unless your own institution's policies allow it.
 
 The Academy does not certify architecture or engineering designs, fire/life safety, structural adequacy, accessibility, cost plans, BOQs, legal compliance, approvals, accreditation outcomes or rankings. All code editions, statutory requirements, manufacturer data, local rates and software behaviours must be verified from current primary sources. Human professional and institutional sign-off is required.
 

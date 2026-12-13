@@ -248,7 +248,7 @@ Prepare site establishment, access and traffic management, hoarding, welfare, te
 
 ## D7. Quality management
 
-Translate requirements into inspection/test plans (ITPs), hold/witness points, submittals, samples, mock-ups, material approvals, inspection records, test certificates, nonconformance reports, corrective action and closeout evidence. Check traceability from specification/drawing to installed work. Verify calibration, testing agency competence and acceptance criteria. Avoid closing nonconformances without objective evidence.
+Translate requirements into inspection/test plans (ITPs), hold/witness points, submittals, samples, mock-ups, material approvals, inspection records, test certificates, nonconformance reports, corrective action and closeout evidence. Check traceability from specification/drawing to completed work. Verify calibration, testing agency competence and acceptance criteria. Avoid closing nonconformances without objective evidence.
 
 ## D8. HSE and environmental management
 

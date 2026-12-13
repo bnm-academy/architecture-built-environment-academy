@@ -2,6 +2,6 @@
 
 Copy this table into a spreadsheet or document and fill one row per item. Columns are listed in the header row.
 
-| issue_id | project | model_or_drawing | discipline | element_guid | location | issue_type | description | priority | raised_by | assigned_to | date_raised | due_date | status | proposed_resolution | verification_evidence | closed_by | date_closed |
+| Issue ID | Project | Model or drawing | Discipline | Element guid | Location | Issue type | Description | Priority | Raised by | Assigned to | Date raised | Due date | Status | Proposed resolution | Verification evidence | Closed by | Date closed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

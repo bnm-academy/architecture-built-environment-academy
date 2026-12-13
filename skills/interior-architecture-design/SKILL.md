@@ -16,7 +16,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 - Coordinate reflected ceiling plans, lighting, power/data, HVAC terminals, sprinklers, detectors, access control and AV.
 - Develop finish, door, ironmongery, furniture, equipment, joinery and signage schedules with performance criteria.
 - Specify substrates, preparation, fixing, durability, fire performance, VOC/emissions, cleaning and replacement strategy.
-- Review samples, prototypes, shop drawings, mock-ups and installation sequencing.
+- Review samples, prototypes, shop drawings, mock-ups and fit-out sequencing.
 - Prepare punch lists, room-by-room snagging and O&M / asset handover information.
 
 ## Required outputs

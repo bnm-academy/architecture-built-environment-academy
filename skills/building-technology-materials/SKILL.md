@@ -10,7 +10,7 @@ Focus on performance, durability, safety, compatibility, constructability and wh
 Define building type/use, climate/exposure, structural system, fire strategy, acoustic needs, thermal/moisture performance, maintenance access, labour/skills, procurement, embodied carbon, cost and local availability.
 
 ## Material appraisal
-Record composition, dimensions, density, mechanical/thermal/moisture properties, fire behaviour, durability, corrosion/chemical compatibility, installation tolerances, testing/certification, maintenance, end-of-life, EPD/LCA evidence and supply chain. Distinguish marketing claims from verified tests.
+Record composition, dimensions, density, mechanical/thermal/moisture properties, fire behaviour, durability, corrosion/chemical compatibility, fixing tolerances, testing/certification, maintenance, end-of-life, EPD/LCA evidence and supply chain. Distinguish marketing claims from verified tests.
 
 ## System coverage
 Foundations, earthworks, masonry, concrete, steel, timber, composites, prefabrication, façades, glazing, partitions, roofs, waterproofing, floors, ceilings, finishes, stairs, doors/windows, landscape works and temporary works.

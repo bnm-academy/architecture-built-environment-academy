@@ -22,7 +22,7 @@ Use this skill to produce traceable, decision-ready work for the named domain. S
 - Fabrication strategy and machine/process selection
 - Digital fabrication files and revision register
 - Prototype test and dimensional report
-- Assembly/installation sequence
+- Assembly and erection sequence
 - Material and waste recovery record
 
 ## Quality-control and professional boundaries

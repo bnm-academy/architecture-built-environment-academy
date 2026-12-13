@@ -15,7 +15,7 @@ Create deliverable-oriented WBS, activity dictionary, logic, durations, calendar
 Time-phased budget; labour/plant/materials; cash flow; cost codes; commitments; accruals; forecast; contingency and change log.
 
 ## Progress
-Set rules for physical progress, weighted milestones, installed quantities or earned value. Record status date, planned/actual, remaining duration, forecast finish, slippage, cause, recovery, owner and confidence. Reject unsupported percentage-complete claims.
+Set rules for physical progress, weighted milestones, quantities in place or earned value. Record status date, planned/actual, remaining duration, forecast finish, slippage, cause, recovery, owner and confidence. Reject unsupported percentage-complete claims.
 
 ## Risk/change
 Risk register with cause-event-effect, probability/impact, owner, response, residual risk, triggers and contingency. Change record includes origin, scope/time/cost/quality/safety/environment/contract impacts, approval and baseline update.
