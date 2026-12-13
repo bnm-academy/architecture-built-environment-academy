@@ -17,7 +17,7 @@ The Academy should prefer official publisher/regulator sources. This register na
 - ISO BIM overview
 - ISO/DIS 19650-1 edition 2 (2026 draft)
 - buildingSMART IFC
-- buildingSMART Standards Server
+- buildingSMART standards library
 
 ## Design, cost and delivery
 

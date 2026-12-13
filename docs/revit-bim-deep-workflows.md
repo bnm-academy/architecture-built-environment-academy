@@ -46,7 +46,7 @@ BIM is the structured management of information throughout an asset lifecycle. R
 
 ## 4. Revit MEP workflow
 
-- Set system classification, names, zones/spaces, service levels, connector conventions, units and required data.
+- Set system classification, names, zones/spaces, service levels, MEP connection conventions, units and required data.
 - Model ducts, pipes, fittings, equipment, terminals, cable trays, conduits, circuits, panels and service clearances.
 - Review connectors, flow direction, system assignment, slopes, insulation, pressure/flow parameters, access and replacement routes.
 - Coordinate plantrooms, risers, ceiling spaces, fire dampers, penetrations, electrical clearances and maintenance access.
