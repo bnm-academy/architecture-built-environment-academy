@@ -9,15 +9,15 @@
 
 ## 1. What this plugin is
 
-This plugin is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no server, no software component and no analytics of its own.
+This plugin is a set of 73 Agent Skills: written instructions that Claude reads to carry out architecture, built-environment, BIM/Revit, construction-management and higher-education tasks. It contains no software and no analytics of its own.
 
 ## 2. What BNM collects
 
-**Nothing.** BNM does not operate any server for this plugin and does not receive, store or process the prompts, files or outputs of people who use it.
+**Nothing.** BNM does not receive, store or process the prompts, files or outputs of people who use this plugin.
 
 ## 3. Who processes your data
 
-When you use these skills, your conversation is processed by Claude and Anthropic under Anthropic's own terms and privacy policy. Anything you connect to Claude separately, or files you share with it, is governed by those services' terms, not by BNM.
+When you use these skills, your conversation is processed by Claude and Anthropic under Anthropic's own terms and privacy policy. Other services or files you use alongside Claude are governed by their own terms, not by BNM.
 
 ## 4. Your responsibilities
 
@@ -25,7 +25,7 @@ Do not paste personal data, student or staff records, children's data, health in
 
 ## 5. Future hosted services
 
-A separately listed hosted connector may be offered by BNM. It is not part of this plugin. Any hosted service will have its own privacy notice covering hosting, retention, transfers and user rights under Indian law, including the phased commencement of the Digital Personal Data Protection Act, 2023 and Rules, 2025.
+Any separate hosted service from BNM will have its own privacy notice covering hosting, retention, transfers and user rights under Indian law, including the phased commencement of the Digital Personal Data Protection Act, 2023 and Rules, 2025.
 
 ## 6. Contact
 

@@ -5,7 +5,7 @@
 **Prepared:** 13 December 2026  
 **Release:** 3.0.3
 
-> **Scope note (3.0.3):** the published bundle is skills-only and collects no data. Sections below on hosting and processing apply only if a hosted connector is launched later.
+> **Scope note (3.0.3):** the published bundle is skills-only and collects no data. Sections below on hosting and processing apply only to a separately offered hosted service.
 
 This is an implementation note for the Academy. It is not legal advice. Counsel should verify the current Gazette, amendments, commencement dates, state-specific requirements and service-specific obligations immediately before launch.
 
@@ -28,7 +28,7 @@ As at 13 December 2026, do not describe all DPDP substantive processing duties a
 
 ## 3. Data minimisation and education-sector risk
 
-The Academy is not an SIS/LMS or student-record platform. Do not process identifiable student or staff records by default. Do not accept children's data, health/disability information, disciplinary records, credentials or client-confidential BIM/project material through this plugin or any future connector. Use synthetic, anonymised or aggregate data. If an institution asks to process identifiable data, first determine whether BNM is a processor acting on documented institutional instructions or a data fiduciary determining its own purposes and means, and execute the appropriate agreement and safeguards.
+The Academy is not an SIS/LMS or student-record platform. Do not process identifiable student or staff records by default. Do not accept children's data, health/disability information, disciplinary records, credentials or client-confidential BIM/project material through this plugin or any hosted service. Use synthetic, anonymised or aggregate data. If an institution asks to process identifiable data, first determine whether BNM is a processor acting on documented institutional instructions or a data fiduciary determining its own purposes and means, and execute the appropriate agreement and safeguards.
 
 ## 4. Data location
 

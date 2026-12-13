@@ -13,7 +13,7 @@ QS states that its rankings data is licensed under Creative Commons Attribution-
 ## Academy workflow
 
 1. Ask the user to specify ranking publisher, exact product (overall or subject), edition/year, subject/category and intended use.
-2. Direct the user to the official publisher page. Do not scrape, bulk-download, cache or reproduce ranked tables or scores through this package.
+2. Direct the user to the official publisher page. Do not scrape, bulk-copy, cache or reproduce ranked tables or scores through this package.
 3. Analyse institution-specific information only from independently accessed, authorised primary sources such as public programme pages, regulations, faculty profiles, research pages and annual reports.
 4. Record publisher, edition, URL and access date for any claim. Distinguish independent facts from ranking outcomes.
 5. If the user supplies ranking data, process only to the extent that the user confirms they have the right to provide and use it for the requested purpose.

@@ -99,18 +99,6 @@ BIM is the structured management of information throughout an asset lifecycle. R
 
 A future cloud integration can use authorised Autodesk Platform Services and Construction Cloud APIs for data management, model derivative/metadata, viewer, automation and webhook event workflows. It must use registered applications, authorised OAuth, least-privilege scopes, token security, consent, audit, revocation and current API terms. API pricing, rate limits, supported file formats and availability must be checked at deployment.
 
-## 11. Local versus remote connector
+## 11. Release-specific caution
 
-- Remote Claude connector: Anthropic's cloud connects to a public HTTPS endpoint. It cannot directly access a user's localhost, office LAN or desktop Revit process.
-- Local Revit add-in: runs inside Revit and has access to the active document through the Revit API. The included example only exports a limited inventory JSON.
-- Local MCP: runs on the workstation and can accept a controlled inventory export or local data. This is appropriate for desktop-local workflows, not for Claude's cloud connector unless explicitly bridged through a secure, supported service.
-- Cloud Autodesk integration: connect to ACC/APS through official APIs and explicit user authorisation. It does not automatically expose the current unsaved desktop model.
-
-## 12. Release-specific caution
-
-The included local add-in starter targets the Revit 2026 baseline and .NET 8 but has not been compiled against Autodesk API assemblies here. Autodesk documentation also flags a newer Revit 2026.5/.NET 10 add-in target; verify the exact product build before compiling, and maintain separate compatible builds where required. Rebuild and test for the exact release and avoid copying API code between Revit versions without checking the official developer guide.
-
-
-## Revit inventory privacy
-
-The v3.0.2 sample exporter is privacy-minimised and aggregate-only: it exports counts of levels, grids, sheets, non-template views and warnings, plus category counts and the Revit release/build. It omits the document title, local RVT path, element IDs/names, sheet numbers, view names, warning descriptions, geometry and parameters. Aggregate metadata can still reveal project context; users must inspect the JSON and have authority to disclose it before sharing.
+Revit API targets differ by release (for example, the Revit 2026 baseline uses .NET 8, and Autodesk documentation flags a newer .NET target for later 2026 updates). Verify the exact product build before compiling any add-in, maintain separate compatible builds where required, and avoid copying API code between Revit versions without checking the official developer guide.

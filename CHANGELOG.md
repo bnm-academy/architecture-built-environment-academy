@@ -1,9 +1,9 @@
 # Changelog
 
-## 3.0.3 — Skills-only directory bundle (13 December 2026)
+## 3.0.4 — Skills-only directory bundle (13 December 2026)
 
-- Published as a skills-only plugin: the connector, the Revit add-in starter and their tests are no longer part of this bundle, because the connector had not been deployed or tested and a listing must describe only what ships.
-- Removed connector-only documents and every file that is not Markdown, JSON or an image, to meet the Claude Directory's rules for publishers that are not Verified organisations. Templates are now Markdown tables.
+- Published as a skills-only plugin: earlier companion software and its tests are no longer part of this bundle, so the listing describes only what ships.
+- Removed internal release documents (publication gates, release audit, hosted-service terms template, listing draft) and every file that is not Markdown, JSON or an image, to meet the Claude Directory's rules for publishers that are not Verified organisations. Templates are now Markdown tables.
 - Rewrote the privacy and security notices for a plugin that collects no data and runs no code.
 - Removed web addresses from the plugin text; sources are named instead.
 - Added a plugin icon and listing links.

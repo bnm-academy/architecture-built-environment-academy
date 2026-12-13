@@ -8,7 +8,7 @@ Sources are named rather than linked. Find each on the issuing organisation's of
 
 - **Anthropic / Claude:** Anthropic's website and Software Directory Policy. Claude is a third-party platform; this Academy is not made, sponsored, validated or endorsed by Anthropic.
 - **QS / TopUniversities:** the QS TopUniversities website, its data copyright notice and its terms and conditions. No QS ranking dataset is included. Seek separate written permission or licence for any reproduction, adaptation, redistribution or commercial reuse.
-- **Autodesk / Revit / Dynamo / APS / ACC:** Autodesk's website, the Revit API documentation and the Autodesk Platform Services terms. No Autodesk binaries, Revit assemblies, proprietary SDK files or add-in source are included.
+- **Autodesk / Revit / Dynamo / APS / ACC:** Autodesk's website, the Revit API documentation and the Autodesk Platform Services terms. No Autodesk binaries, Revit assemblies, or proprietary SDK files are included.
 - **ISO:** the ISO website. Standards are identified by designation; no full ISO standard text is included. ISO standards are generally copyrighted and may require purchase/licensing.
 - **buildingSMART:** the buildingSMART International website. IFC/openBIM references are pointers to published source materials; no proprietary certification is claimed.
 - **Council of Architecture (India), NBA, NAAC, NIRF, UGC, BIS:** Official names are used for identification and regulatory mapping. No approval, partnership or endorsement is claimed.

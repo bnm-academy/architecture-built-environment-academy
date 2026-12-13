@@ -2,7 +2,7 @@
 
 **Release:** 3.0.3 — BNM / India-configured, skills-only plugin bundle  
 **Public publisher label:** BNM  
-**Package type:** Independent Claude plugin bundle: Agent Skills only (no MCP server, no executable add-ins)  
+**Package type:** Independent Claude plugin bundle: Agent Skills only  
 **Skill modules:** 73
 
 A multidisciplinary AI support system for architecture, planning, design, engineering coordination, building technology, BIM/Revit, construction/project management, quantity surveying, asset operations, and higher-education institutions.
@@ -30,13 +30,9 @@ Use `docs/skill-catalogue.md` for the full 73-skill index.
 
 `docs/` includes the master operating manual, skill catalogue, accreditation/regulatory map, global standards register, BIM/Revit handbook, ranking benchmark protocol, QS Architecture & Built Environment official-source link and lawful-use guide and source register. `templates/` contains programme, evidence, risk, BIM issue, BOQ, design review, academic calendar, project execution and strategy templates.
 
-## Using the plugin and public distribution
+## Scope
 
-This repository is a Claude plugin bundle containing Agent Skills only. It does not run any process or send data to any BNM-operated service. Skills are instructions that Claude reads; all processing happens inside the user's Claude session under Anthropic's own terms.
-
-An MCP connector and a Revit add-in were developed in earlier release candidates. They are **not** part of this bundle and will only be published separately once they are deployed, security-tested and cleared.
-
-Add it to Claude from the Claude Directory once the listing is approved. Submission is not approval.
+This plugin is made of Agent Skills only: written instructions, templates and reference documents. It does not run any process, store anything or send data anywhere. Listing in the Claude Directory follows Anthropic's review; submission is not approval.
 
 ## Framework discipline
 
@@ -52,7 +48,7 @@ COA, NBA, NAAC, NIRF, QS, RIBA, ARB, NAAB, ABET, UNESCO-UIA and CIOB are not int
 
 ## Safety, privacy and limits
 
-This bundle collects no data. It contains no server, analytics or tracking of its own. Do not paste personal data, student or staff records, confidential client drawings or credentials into Claude when using these skills unless your own institution's policies allow it.
+This bundle collects no data and has no analytics or tracking. Do not paste personal data, student or staff records, confidential client drawings or credentials into Claude when using these skills unless your own institution's policies allow it.
 
 The Academy does not certify architecture or engineering designs, fire/life safety, structural adequacy, accessibility, cost plans, BOQs, legal compliance, approvals, accreditation outcomes or rankings. All code editions, statutory requirements, manufacturer data, local rates and software behaviours must be verified from current primary sources. Human professional and institutional sign-off is required.
 
@@ -61,13 +57,13 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 - Removed the embedded QS 2026 ranking table. The package now links to the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
 - Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (v3.0.3 ships no code.)
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
-- v3.0.3: removed the MCP connector, the Revit add-in source and their tests from the published bundle, so the listing describes only what ships.
+- v3.0.3: the plugin now ships Agent Skills and documents only, so the listing describes only what ships.
 
-See `LICENSE`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `PROFESSIONAL_AND_REGULATORY_LIMITS.md`, `PRIVACY.md`, `SECURITY.md`, `TERMS_OF_USE_TEMPLATE.md`, `CONTACT_AND_SUPPORT.md`, `LEGAL_RELEASE_AUDIT.md` and `PUBLICATION_GATES.md`.
+See `LICENSE`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `PROFESSIONAL_AND_REGULATORY_LIMITS.md`, `PRIVACY.md`, `SECURITY.md` and `CONTACT_AND_SUPPORT.md`.
 
 Primary intended jurisdiction: India. Public contact: +91 98006 01411. No global legal clearance is represented. Live contact verification, trademark clearance and India/international legal review remain publisher responsibilities. No endorsement or affiliation is implied.
 
 
 ## BNM / India configuration
 
-See `CONTACT_AND_SUPPORT.md`, `PRIVACY.md`, `TERMS_OF_USE_TEMPLATE.md` and `INDIA_JURISDICTION_AND_DATA_PROTECTION.md`. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.
+See `CONTACT_AND_SUPPORT.md`, `PRIVACY.md` and `INDIA_JURISDICTION_AND_DATA_PROTECTION.md`. The public publisher label is BNM only. The contact number is publisher-supplied and must be verified before launch.

@@ -24,6 +24,6 @@ No support hours or response-time commitment has been supplied. Do not advertise
 
 ## Public policy links
 
-`PRIVACY.md` and `SECURITY.md` are published in this public repository and are readable without login. `TERMS_OF_USE_TEMPLATE.md` remains a template pending legal review and is not presented as operative terms.
+`PRIVACY.md` and `SECURITY.md` are published in this public repository and are readable without login.
 
 **Publication status:** contact details supplied and policies published in the repository; live contact verification, legal operator disclosure where required and public-address requirements remain to be confirmed.

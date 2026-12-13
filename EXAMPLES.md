@@ -1,6 +1,6 @@
 # Working examples for directory review
 
-The examples below exercise the bundle's Agent Skills. Use synthetic sample data only. The sample data file in `examples/` contains non-identifying sample rooms, BOQ values and course outcomes for repeatable tests. No account, server or credential is needed.
+The examples below exercise the bundle's Agent Skills. Use synthetic sample data only. The sample data file in `examples/` contains non-identifying sample rooms, BOQ values and course outcomes for repeatable tests. No account or sign-in is needed.
 
 ## Example 1 — Revit Architecture QA checklist
 
