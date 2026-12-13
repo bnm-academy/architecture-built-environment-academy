@@ -24,6 +24,6 @@ No support hours or response-time commitment has been supplied. Do not advertise
 
 ## Public policy links
 
-This repository contains `PRIVACY.md`, `TERMS_OF_USE_TEMPLATE.md` and `SECURITY.md`. They are not yet published at a stable public URL. Before enabling a remote service or submitting it to a directory, publish the final documents on a BNM-controlled HTTPS domain and test that the links are accessible without login.
+`PRIVACY.md` and `SECURITY.md` are published in this public repository at https://github.com/bnm-academy/architecture-built-environment-academy and are readable without login. `TERMS_OF_USE_TEMPLATE.md` remains a template pending legal review and is not presented as operative terms.
 
-**Publication status:** contact details supplied; live contact verification, stable public policy URLs, legal operator disclosure where required and public-address requirements remain to be confirmed.
+**Publication status:** contact details supplied and policies published in the repository; live contact verification, legal operator disclosure where required and public-address requirements remain to be confirmed.
