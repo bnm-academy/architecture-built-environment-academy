@@ -59,7 +59,7 @@ The Academy does not certify architecture or engineering designs, fire/life safe
 ## Legal-clean release changes
 
 - Removed the embedded QS 2026 ranking table. The package now links to the official QS page and copyright terms but stores no QS ranks, scores or table rows. QS's current notice identifies a CC BY-NC-ND 4.0 licence and separate commercial-use/reproduction conditions; seek permission before reproducing or adapting its data.
-- Added scoped dual licensing: original code under MIT; original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights.
+- Scoped licensing: original written skills/docs/templates under CC BY 4.0, only to the extent the publisher controls the relevant rights. (v3.0.3 ships no code.)
 - Added third-party trademark, non-affiliation, professional-use, terms, privacy, security and publication-gate notices.
 - v3.0.3: removed the MCP connector, the Revit add-in source and their tests from the published bundle, so the listing describes only what ships.
 

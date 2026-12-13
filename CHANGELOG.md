@@ -6,6 +6,8 @@
 - Removed connector-only documents (`CONNECTOR_LISTING.md`, `HOSTING_AND_DATA_RESIDENCY.md`, connector deployment and architecture docs).
 - Rewrote `PRIVACY.md` for a skills-only bundle that collects no data.
 - Updated README, directory listing, examples, licence scope, notices, validator and CI to match.
+- Removed `scripts/validate_package.py`, the CI workflow and `LICENSE-CODE-MIT.md`: the Claude Directory does not accept scripts from non-Verified publishers, so the bundle now ships no code.
+- Added a plugin icon (`.claude-plugin/icon.png`).
 - Dropped the "Autodesk" and "QS" keywords from the manifest to reduce third-party trademark use.
 
 ## 3.0.2 — BNM / India legal-clean configuration (13 December 2026)

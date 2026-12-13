@@ -14,7 +14,7 @@ This package intentionally contains no copied ranking tables, full standards, pr
 
 ## Dependencies
 
-This skills-only bundle has no runtime dependencies. `scripts/validate_package.py` uses the Python standard library only.
+This skills-only bundle has no runtime dependencies and ships no code.
 
 ## Source use rule
 

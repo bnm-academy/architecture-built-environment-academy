@@ -13,11 +13,7 @@ Contributions should improve accuracy, traceability, accessibility, global appli
 
 ## Validation
 
-Run:
-
-```bash
-python scripts/validate_package.py
-```
+Check before release that every `skills/<name>/SKILL.md` has `name` and `description` front matter, that `name` matches its folder, and that the bundle contains only Markdown, text, JSON, YAML, CSV and images. The Claude Directory rejects scripts from publishers that are not Verified organisations.
 
 ## Protected content
 
