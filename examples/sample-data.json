@@ -1,0 +1,48 @@
+{
+  "notice": "Synthetic demonstration data only. No real client, student, staff or institutional data.",
+  "room_schedule": [
+    {
+      "name": "Design Studio",
+      "code": "A-101",
+      "area": 120.0
+    },
+    {
+      "name": "Seminar Room",
+      "code": "A-102",
+      "area": 48.0
+    },
+    {
+      "name": "Model Workshop",
+      "code": "A-103",
+      "area": 72.0
+    }
+  ],
+  "boq_items": [
+    {
+      "description": "Concrete (illustrative quantity and rate)",
+      "quantity": 10.0,
+      "rate": 6500.0,
+      "amount": 65000.0
+    },
+    {
+      "description": "Reinforcement (illustrative quantity and rate)",
+      "quantity": 2.5,
+      "rate": 72000.0,
+      "amount": 180000.0
+    }
+  ],
+  "course": {
+    "programme": "B.Arch (synthetic example)",
+    "course_name": "Building Construction and Technology",
+    "outcomes": [
+      "Explain selected building material properties using evidence.",
+      "Compare construction systems against declared performance criteria.",
+      "Prepare annotated technical details for a defined building assembly."
+    ],
+    "assessment_methods": [
+      "Material case study",
+      "Comparative analysis",
+      "Technical drawing"
+    ]
+  }
+}

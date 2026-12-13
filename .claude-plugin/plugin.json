@@ -1,0 +1,33 @@
+{
+  "name": "architecture-built-environment-academy",
+  "displayName": "Architecture & Built Environment Academy",
+  "version": "3.0.3",
+  "description": "Independent multidisciplinary architecture, built-environment, BIM/Revit, construction-management and higher-education workflows for Claude, delivered as 73 Agent Skills. Published by BNM; not affiliated with or endorsed by Anthropic, Autodesk or any regulator.",
+  "author": {
+    "name": "BNM"
+  },
+  "license": "See LICENSE (MIT for original code; CC BY 4.0 for original written materials; third-party material excluded)",
+  "keywords": [
+    "architecture",
+    "architectural-design",
+    "interior-architecture",
+    "landscape-architecture",
+    "urban-design",
+    "urban-planning",
+    "construction-management",
+    "quantity-surveying",
+    "BIM",
+    "Revit",
+    "Dynamo",
+    "IFC",
+    "openBIM",
+    "building-services",
+    "structural-engineering",
+    "sustainability",
+    "higher-education",
+    "accreditation",
+    "research",
+    "facilities-management",
+    "digital-twin"
+  ]
+}

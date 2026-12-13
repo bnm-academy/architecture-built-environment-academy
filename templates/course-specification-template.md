@@ -1,0 +1,22 @@
+# Course specification template
+
+- Course code / title / credits / semester / level:
+- Programme / academic year / version:
+- Course coordinator / teaching team:
+- Prerequisites / co-requisites:
+- Course rationale and contribution to programme:
+- Course description / scope / exclusions:
+- CLO1…CLOn (observable verb + performance context):
+- CLO–PLO mapping (scale and rationale):
+- Unit / content / contact hours / sequence:
+- Learning methods (studio, lecture, seminar, field, lab, workshop, site):
+- Assessment components / weight / timing:
+- Rubric / criteria / achievement levels:
+- Direct evidence and indirect feedback:
+- CLO attainment method / threshold / moderation:
+- Learning resources / software / standards / local code references:
+- Accessibility / inclusion / safety / fieldwork risk:
+- Academic integrity / AI use / citation policy:
+- Feedback turnaround / re-assessment / appeals:
+- Course report / improvement actions:
+- Approval / review date / revision history:
