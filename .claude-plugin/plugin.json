@@ -7,6 +7,11 @@
     "name": "BNM"
   },
   "license": "CC BY 4.0 for original written materials; third-party material excluded. See LICENSE.",
+  "homepage": "https://github.com/bnm-academy/architecture-built-environment-academy",
+  "repository": "https://github.com/bnm-academy/architecture-built-environment-academy",
+  "documentationUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/docs/skill-catalogue.md",
+  "supportUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/CONTACT_AND_SUPPORT.md",
+  "privacyPolicyUrl": "https://github.com/bnm-academy/architecture-built-environment-academy/blob/main/PRIVACY.md",
   "keywords": [
     "architecture",
     "architectural-design",
